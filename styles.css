@@ -1,0 +1,139 @@
+/* ==========================================================================
+   1. CSS Reset & Base Variables
+   ========================================================================== */
+:root {
+    --primary-color: #2563eb;    /* Royal Blue */
+    --secondary-color: #1e293b;  /* Dark Slate */
+    --accent-color: #f59e0b;     /* Amber/Gold */
+    --text-color: #334155;       /* Charcoal Body Text */
+    --bg-color: #f8fafc;         /* Light Gray Background */
+    --white: #ffffff;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* ==========================================================================
+   2. Header & Navigation Layout
+   ========================================================================== */
+header {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* ==========================================================================
+   3. Main Content & Hero Section
+   ========================================================================== */
+main {
+    min-height: calc(100vh - 140px); /* Keeps footer at bottom on short pages */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+#hero {
+    text-align: center;
+    max-width: 600px;
+}
+
+#hero h1 {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+#hero p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8; /* Darker blue shade */
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* ==========================================================================
+   4. Footer Layout
+   ========================================================================== */
+footer {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   5. Responsive Design Media Queries
+   ========================================================================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        gap: 1rem;
+    }
+
+    #hero h1 {
+        font-size: 2rem;
+    }
+}
